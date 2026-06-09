@@ -26,7 +26,7 @@ export default function SchoolStory() {
           </p>
           <p className="text-[#5A6A8A] text-base leading-relaxed mb-4">
             In just a few years, we have built a warm community of 250+ students, 20+ dedicated teachers,
-            and families who trust us as partners in their child's journey.
+            and families who trust us as partners in their child&apos;s journey.
           </p>
           <p className="text-[#5A6A8A] text-base leading-relaxed mb-8">
             Our school is more than a place of learning — it is a second home where every child is known by
