@@ -1,0 +1,78 @@
+import type { GalleryItem } from '@/types';
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  // ── Festivals ──────────────────────────────────────────────────────────────
+  { id: 'f1',  category: 'festivals', caption: 'Republic Day Celebration',           src: '/images/republic-day.jpeg' },
+  { id: 'f2',  category: 'festivals', caption: 'Republic Day Flag Hoisting',         src: '/images/republic-day-2.jpeg' },
+  { id: 'f3',  category: 'festivals', caption: 'Saraswati Puja',                     src: '/images/saraswati-puja.jpeg' },
+  { id: 'f4',  category: 'festivals', caption: 'Makar Sankranti Festival',           src: '/images/makar-sankranti.jpeg' },
+  { id: 'f5',  category: 'festivals', caption: 'Holi — Colours of Joy',              src: '/images/holi-celebration.jpeg' },
+  { id: 'f6',  category: 'festivals', caption: 'Holi Festival Celebration',          src: '/images/holi-celebration-2.jpeg' },
+  { id: 'f7',  category: 'festivals', caption: 'Independence Day Celebration',       src: '/images/independence-day.jpeg' },
+  { id: 'f8',  category: 'festivals', caption: 'Independence Day — Flag Hoisting',   src: '/images/independence-day-2.jpeg' },
+  { id: 'f9',  category: 'festivals', caption: 'Dahi Handi — Janmastami',            src: '/images/dahi-handi.jpeg' },
+  { id: 'f10', category: 'festivals', caption: 'Janmastami Celebration',             src: '/images/janmastami.jpeg' },
+  { id: 'f11', category: 'festivals', caption: 'Radha Kanha Cultural Program',       src: '/images/radha-kanha.jpeg' },
+  { id: 'f12', category: 'festivals', caption: 'Ganesh Utsav',                       src: '/images/ganesh-utsav.jpeg' },
+  { id: 'f13', category: 'festivals', caption: 'Navratri Festival',                  src: '/images/navratri.jpeg' },
+  { id: 'f14', category: 'festivals', caption: 'Navratri Garba Dance',               src: '/images/navratri-garba.jpeg' },
+  { id: 'f15', category: 'festivals', caption: 'Gandhi Jayanti Celebration',         src: '/images/gandhi-jayanti.jpeg' },
+  { id: 'f16', category: 'festivals', caption: 'Hindi Diwas Celebration',            src: '/images/hindi-diwas.jpeg' },
+  { id: 'f17', category: 'festivals', caption: 'Van Mahotsav — Tree Plantation',     src: '/images/van-mahotsav.jpeg' },
+  { id: 'f18', category: 'festivals', caption: 'Guru Purnima Celebration',           src: '/images/guru-purnima.jpeg' },
+  { id: 'f19', category: 'festivals', caption: 'Diwali Gift Distribution',           src: '/images/diwali-gift.jpeg' },
+  { id: 'f20', category: 'festivals', caption: 'Vande Mataram 150th Anniversary',    src: '/images/vande-mataram.jpeg' },
+  { id: 'f21', category: 'festivals', caption: 'Saint Namdev Jayanti',               src: '/images/saint-namdev.jpeg' },
+  { id: 'f22', category: 'festivals', caption: 'Christmas Celebration',              src: '/images/christmas.jpeg' },
+
+  // ── Arts & Crafts ──────────────────────────────────────────────────────────
+  { id: 'a1',  category: 'arts', caption: 'Kite Making — Makar Sankranti',          src: '/images/makar-sankranti-kite-making.jpeg' },
+  { id: 'a2',  category: 'arts', caption: 'Student Art Gallery',                    src: '/images/art-gallery.jpeg' },
+  { id: 'a3',  category: 'arts', caption: 'Creative Artwork by Students',           src: '/images/art-gallery-2.jpeg' },
+  { id: 'a4',  category: 'arts', caption: 'Art Exhibition',                         src: '/images/art-gallery-3.jpeg' },
+  { id: 'a5',  category: 'arts', caption: 'Art by Our Students',                    src: '/images/art-by-students.jpeg' },
+  { id: 'a6',  category: 'arts', caption: 'Painting by a Student',                  src: '/images/painting-by-student.jpeg' },
+  { id: 'a7',  category: 'arts', caption: 'Dance Performance',                      src: '/images/dance-parties.jpeg' },
+  { id: 'a8',  category: 'arts', caption: 'World Music Day Performance',            src: '/images/music-day.jpeg' },
+  { id: 'a9',  category: 'arts', caption: 'Music Day Celebration',                  src: '/images/music-day-2.jpeg' },
+  { id: 'a10', category: 'arts', caption: 'Rakhi Making — Raksha Bandhan',          src: '/images/rakhi-making.jpeg' },
+  { id: 'a11', category: 'arts', caption: 'Diya & Lamp Making',                     src: '/images/diya-making.jpeg' },
+  { id: 'a12', category: 'arts', caption: 'Toran Making — Diwali Craft',            src: '/images/toran-making.jpeg' },
+  { id: 'a13', category: 'arts', caption: 'Durga Making with Matchsticks',          src: '/images/durga-making.jpeg' },
+
+  // ── Activities ─────────────────────────────────────────────────────────────
+  { id: 'ac1', category: 'activities', caption: 'Students in Classroom',            src: '/images/classroom.jpg' },
+  { id: 'ac2', category: 'activities', caption: 'Annual Science Exhibition',        src: '/images/science-exhibition.jpeg' },
+  { id: 'ac3', category: 'activities', caption: 'International Yoga Day',           src: '/images/yoga-day.jpeg' },
+  { id: 'ac4', category: 'activities', caption: 'Movie Time with Students',         src: '/images/movie-time.jpg' },
+  { id: 'ac5', category: 'activities', caption: "Doctor's Day",                     src: '/images/doctors-day.jpeg' },
+  { id: 'ac6', category: 'activities', caption: 'Yellow Day Celebration',           src: '/images/yellow-day.jpeg' },
+  { id: 'ac7', category: 'activities', caption: 'Nature Talk — Environmental Awareness', src: '/images/nature-talk.jpeg' },
+  { id: 'ac8', category: 'activities', caption: 'School Campus',                    src: '/images/campus-side.jpeg' },
+  { id: 'ac9', category: 'activities', caption: 'Friendship Day Celebration',       src: '/images/friendship-day.jpeg' },
+
+  // ── Celebrations ───────────────────────────────────────────────────────────
+  { id: 'c1',  category: 'celebrations', caption: 'Birthday Celebration',              src: '/images/birthday-celebration.jpg' },
+  { id: 'c2',  category: 'celebrations', caption: 'Student Birthday Celebration',      src: '/images/student-birthday.jpeg' },
+  { id: 'c3',  category: 'celebrations', caption: 'Teacher Birthday Celebration',      src: '/images/teacher-birthday.jpeg' },
+  { id: 'c4',  category: 'celebrations', caption: "Director's Birthday Celebration",   src: '/images/director-birthday.jpeg' },
+  { id: 'c5',  category: 'celebrations', caption: "Teachers' Day Celebration",         src: '/images/teachers-day.jpeg' },
+  { id: 'c6',  category: 'celebrations', caption: "Teachers' Day — Student Tribute",   src: '/images/teachers-day-2.jpeg' },
+  { id: 'c7',  category: 'celebrations', caption: "Grand Parents' Day",                src: '/images/grandparents-day.jpeg' },
+  { id: 'c8',  category: 'celebrations', caption: "Grand Parents' Day — Family Moments", src: '/images/grandparents-day-2.jpeg' },
+  { id: 'c9',  category: 'celebrations', caption: "Children's Day Celebration",        src: '/images/childrens-day.jpeg' },
+  { id: 'c10', category: 'celebrations', caption: "Children's Day — Fun Activities",   src: '/images/childrens-day-2.jpeg' },
+  { id: 'c11', category: 'celebrations', caption: "Children's Day — Dance & Drama",    src: '/images/childrens-day-3.jpeg' },
+  { id: 'c12', category: 'celebrations', caption: 'School Opening Day 2025',           src: '/images/opening-day.jpg' },
+  { id: 'c13', category: 'celebrations', caption: 'Vidhya Aaramb — New Session Begins', src: '/images/vidhya-aaramb.jpg' },
+  { id: 'c14', category: 'celebrations', caption: "Teachers' Farewell",                src: '/images/teachers-farewell.jpeg' },
+  { id: 'c15', category: 'celebrations', caption: "Doctor's Day Celebration",          src: '/images/doctors-day-2.jpeg' },
+];
+
+export const GALLERY_FILTERS = [
+  { label: 'All',          value: 'all' },
+  { label: 'Festivals',    value: 'festivals' },
+  { label: 'Arts & Crafts', value: 'arts' },
+  { label: 'Activities',   value: 'activities' },
+  { label: 'Celebrations', value: 'celebrations' },
+];
