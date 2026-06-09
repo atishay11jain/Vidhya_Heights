@@ -24,9 +24,10 @@ export async function POST(req: NextRequest) {
 
     return NextResponse.json({ success: true });
   } catch (err) {
-    console.error('D1 insert error:', err);
+    const msg = err instanceof Error ? err.message : String(err);
+    console.error('D1 insert error:', msg);
     return NextResponse.json(
-      { success: false, error: 'Failed to save enquiry. Please try again.' },
+      { success: false, error: msg },
       { status: 500 },
     );
   }

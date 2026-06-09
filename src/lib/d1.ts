@@ -12,7 +12,6 @@ export async function d1Query(
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({ sql, params }),
-    cache: 'no-store',
   });
 
   const data = await res.json() as {
